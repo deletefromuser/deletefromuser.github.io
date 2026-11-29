@@ -111,6 +111,9 @@ Add-LocalGroupMember -group &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;H
 &lt;/ol&gt;
 &lt;h3 id=&#34;调整虚拟机分辨率&#34;&gt;调整虚拟机分辨率&lt;/h3&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;set-vmvideo 虚拟机名 -horizontalresolution:1920 -verticalresolution:1080 -resolutiontype single
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;将vhd转换为vhdx&#34;&gt;将vhd转换为vhdx&lt;/h3&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4&#34;&gt;&lt;code class=&#34;language-powershell&#34; data-lang=&#34;powershell&#34;&gt;&lt;span style=&#34;color:#75715e&#34;&gt;# 管理员模式打开powershell&lt;/span&gt;
+Convert-VHD -Path &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;C:\Path\To\Disk.vhd&amp;#34;&lt;/span&gt; -DestinationPath &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;C:\Path\To\Disk.vhdx&amp;#34;&lt;/span&gt;
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;参考&#34;&gt;参考&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href=&#34;https://gist.github.com/HimDek/6edde284203a620745fad3f762be603b&#34;&gt;Hyper-V in Windows 10 and Windows 11 Home Edition&lt;/a&gt;&lt;/li&gt;
