@@ -6,7 +6,7 @@
 <title>win10/11 家庭版中使用Hyper-V虚拟机 – HA</title>
 <meta name="description" content="开启Hyper-V # 执行命令后重启pushd &amp;amp;#34;%~dp0&amp;amp;#34;dir /b %SystemRoot%\servicing\Packages\*Hyper-V*.mum &amp;amp;gt;hyper-v.txtfor /f %%i in (&amp;amp;#39;findstr /i . hyper-v.txt …">
 <meta name="created" content="2026-09-28T08:00:00+0800">
-<meta name="modified" content="2026-10-03T16:41:35+0800">
+<meta name="modified" content="2026-11-29T17:16:14+0800">
 
 
 <meta property="og:site_name" content="HA">
@@ -31,7 +31,7 @@
     "@type": "WebPage",
     "headline": "win10/11 家庭版中使用Hyper-V虚拟机",
     "datePublished": "2026-09-28T08:00:00+08:00",
-    "dateModified": "2026-10-03T16:41:35+08:00",
+    "dateModified": "2026-11-29T17:16:14+08:00",
     "url" : "/blog/pgm/2026092801/",
     "description": "开启Hyper-V # 执行命令后重启\rpushd \u0026amp;#34;%~dp0\u0026amp;#34;\rdir /b %SystemRoot%\\servicing\\Packages\\*Hyper-V*.mum \u0026amp;gt;hyper-v.txt\rfor /f %%i in (\u0026amp;#39;findstr /i . hyper-v.txt …",
     "keywords": ["vm","hyper-v","tip"],
@@ -144,6 +144,9 @@ Add-LocalGroupMember -group <span style="color:#e6db74">&#34;Hyper-V Administrat
 </ol>
 <h3 id="调整虚拟机分辨率">调整虚拟机分辨率</h3>
 <div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-shell" data-lang="shell">set-vmvideo 虚拟机名 -horizontalresolution:1920 -verticalresolution:1080 -resolutiontype single
+</code></pre></div><h3 id="将vhd转换为vhdx">将vhd转换为vhdx</h3>
+<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-powershell" data-lang="powershell"><span style="color:#75715e"># 管理员模式打开powershell</span>
+Convert-VHD -Path <span style="color:#e6db74">&#34;C:\Path\To\Disk.vhd&#34;</span> -DestinationPath <span style="color:#e6db74">&#34;C:\Path\To\Disk.vhdx&#34;</span>
 </code></pre></div><h2 id="参考">参考</h2>
 <ul>
 <li><a href="https://gist.github.com/HimDek/6edde284203a620745fad3f762be603b">Hyper-V in Windows 10 and Windows 11 Home Edition</a></li>
@@ -154,7 +157,7 @@ Add-LocalGroupMember -group <span style="color:#e6db74">&#34;Hyper-V Administrat
 
 <div class="content content--bottom">
 <p class="content-dates">
-Updated: 2026-10-03 16:41<br>
+Updated: 2026-11-29 17:16<br>
 Created: 2026-09-28 08:00
 </p>
 </div><script src="https://utteranc.es/client.js"
